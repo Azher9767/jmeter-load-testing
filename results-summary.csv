@@ -1,0 +1,4 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Login API,200,344,263,1290,148.91,0.000%,19.48368,54.55,4.51,2867.0
+Search Product,200,327,249,2927,234.06,0.000%,18.16201,679.46,2.45,38309.2
+TOTAL,400,336,249,2927,196.34,0.000%,35.38257,711.39,6.48,20588.1
